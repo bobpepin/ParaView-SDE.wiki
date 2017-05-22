@@ -3,7 +3,12 @@ Welcome to the ParaView-SDE wiki!
 Paraview Python docs: 
 http://www.paraview.org/ParaView/Doc/Nightly/www/py-doc/
 
-Notes:
+* Debugging aids:
+    print(output.GetInformationObject(0))
+    vtkdata = output.GetInformationObject(0).Get(vtkDataObject.DATA_OBJECT())
+    print(vtkdata.GetPointData().GetAbstractArray(0))
+
+* Notes:
 
 Before a REQUEST_DATA, all the DATA_OBJECTS are reset through data->PrepareForNewData(). This means that REQ_DATA_OBJECT and REQ_INFORMATION shouldn't do any initialisation of the DATA_OBJECTS, but only of the vtkDataSets (see vtkDemandDrivenPipeline::ExecuteDataStart).
 
