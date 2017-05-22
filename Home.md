@@ -4,6 +4,7 @@ Paraview Python docs:
 http://www.paraview.org/ParaView/Doc/Nightly/www/py-doc/
 
 * Debugging aids:
+
     print(output.GetInformationObject(0))
     vtkdata = output.GetInformationObject(0).Get(vtkDataObject.DATA_OBJECT())
     print(vtkdata.GetPointData().GetAbstractArray(0))
