@@ -9,7 +9,11 @@ http://www.paraview.org/ParaView/Doc/Nightly/www/py-doc/
      vtkdata = output.GetInformationObject(0).Get(vtkDataObject.DATA_OBJECT())
      print(vtkdata.GetPointData().GetAbstractArray(0))
 
-# Notes:
+# ParaView Notes:
+
+Paraview hangs if ProcessRequest() returns 0
+
+# VTK Notes:
 
 Need to allocate cells when using vtkPolyData
 
