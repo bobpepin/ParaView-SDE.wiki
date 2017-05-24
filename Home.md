@@ -13,6 +13,8 @@ http://www.paraview.org/ParaView/Doc/Nightly/www/py-doc/
 
 Paraview hangs if ProcessRequest() returns 0
 
+Paraview crashes unless the pipeline object defines at least 1 input and 1 output port, with the output port properly initialised (set DataType)
+
 # VTK Notes:
 
 Need to allocate cells when using vtkPolyData
